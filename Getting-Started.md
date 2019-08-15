@@ -6,11 +6,11 @@ Let us see how you can make and run your first JAVA program using Notepad and co
 * Extension of the file must be .java
 * Type `HelloJava` Program in this file:
 
-public class HelloJava{
-    public static void main(String[] args){
-        System.out.println("Hello Java");
-    }
-}
+`public class HelloJava{`
+    `public static void main(String[] args){`
+        `System.out.println("Hello Java");`
+    `}`
+`}`
 
 * Save the file in c:\test folder.
 * Compile program using command javac Hello.java
